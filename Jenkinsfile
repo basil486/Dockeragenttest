@@ -2,7 +2,7 @@ pipeline {
     agent {
         docker {
             image 'nginx:latest'
-            args '-p 8080:80'
+          
         }
     }
 
@@ -13,11 +13,7 @@ pipeline {
             }
         }
 
-        stage('List Files') {
-            steps {
-                sh 'ls -l /usr/share/nginx/html'
-            }
         }
     }
-}
+
 
